@@ -32,4 +32,4 @@ Este projeto está funcional em sua versão inicial, mas planejo adicionar novid
 
 
 ## 👨‍💻 Autor
-Desenvolvido por **Breno**
+Desenvolvido por **Breno/breno-del13**
