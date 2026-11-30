@@ -2,7 +2,7 @@
 
 Um clone clássico do jogo **Pong** desenvolvido em **C++** utilizando a biblioteca gráfica **Raylib**, com sistema de menu interativo, ajuste dinâmico de velocidade da bola e cores aleatórias a cada partida.
 
-![Gameplay do Pong](screenshots/GamePlay.png)
+![Gameplay do Pong](screenshots/GamePlay.PNG)
 
 ## 🎮 Funcionalidades
 - **Menu Interativo:** Iniciar com `ENTER` ou clique do mouse.
