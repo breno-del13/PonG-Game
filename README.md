@@ -1,35 +1,48 @@
-# 🏓 Pong Game (C++ & Raylib)
+# 🏓 Pong Game
 
-Um clone clássico do jogo **Pong** desenvolvido em **C++** utilizando a biblioteca gráfica **Raylib**, com sistema de menu interativo, ajuste dinâmico de velocidade da bola e cores aleatórias a cada partida.
+![Gameplay](screenshots/GamePlay.PNG)
 
-![Gameplay do Pong](screenshots/GamePlay.PNG)
+Uma recriação do clássico Pong desenvolvida em C++ utilizando a biblioteca Raylib, com modos de jogo, inteligência artificial, personalização de cores e efeitos sonoros.
 
 ## 🎮 Funcionalidades
-- **Menu Interativo:** Iniciar com `ENTER` ou clique do mouse.
-- **Controle de Velocidade:** Ajuste a velocidade da bola diretamente no menu (`+` / `-`).
-- **Cores Dinâmicas:** Sorteio aleatório de cores para a bola, raquetes e interface a cada rodada.
-- **Placar em Tempo Real:** Contagem de vitórias para Player 1 e Player 2.
+
+- Modo 1V1.
+- Modo contra o computador.
+- Ajuste de velocidade da bola.
+- Aceleração progressiva.
+- Personalização de cores.
+- Sistema de pontuação.
+- Música e efeitos sonoros.
+- Tela cheia e adaptação ao redimensionamento da janela.
 
 ## 🕹️ Controles
-- **Player 1 (Esquerda):** `Seta para Cima` / `Seta para Baixo`
-- **Player 2 (Direita):** `W` / `S`
-- **Menu:** `ENTER` ou `Clique Esquerdo do Mouse`
 
-## 🛠️ Como Compilar e Executar (Windows / MinGW)
-Certifique-se de ter a **Raylib** instalada e execute no terminal:
+| Tecla | Ação |
+|---|---|
+| ↑ / ↓ | Jogador 1 |
+| W / S | Jogador 2 |
+| Mouse | Interação com o menu |
+| F11 | Tela cheia |
+| ESC | Sair |
 
-\`\`\`bash
-g++ src/main.cpp -o pong.exe -O1 -Wall -I "C:/raylib/raylib-5.5_win64_mingw-w64/include" -L "C:/raylib/raylib-5.5_win64_mingw-w64/lib" -lraylib -lopengl32 -lgdi32 -lwinmm
-\`\`\`
+## 🛠️ Tecnologias
 
-## 🚀 Melhorias Futuras (V2)
-Este projeto está funcional em sua versão inicial, mas planejo adicionar novidades em uma futura atualização:
+- C++
+- Raylib
+- MSYS2 UCRT64
 
-- [ ] Efeitos sonoros (colisão nas raquetes, paredes e pontuação)
-- [ ] Modo 1 Jogador (contra CPU / Inteligência Artificial)
-- [ ] Aumento progressivo da velocidade da bola durante o rally
-- [ ] Tela de fim de partida (Game Over) com opção de revanche
+## ⚙️ Compilação e execução
 
+```bash
+g++ src/main.cpp -I"./raylib_src/src" -L"./raylib_src/src" -lraylib -lopengl32 -lgdi32 -lwinmm -o ./bin/PongGame.exe && ./bin/PongGame.exe
+```
+
+## 🎮 Em jogo
+
+![Pong Game](screenshots/screenshotG.PNG)
 
 ## 👨‍💻 Autor
-Desenvolvido por **Breno/breno-del13**
+
+Desenvolvido por Breno.
+
+GitHub: [breno-del13](https://github.com/breno-del13)
