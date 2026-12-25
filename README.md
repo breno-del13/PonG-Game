@@ -1,6 +1,6 @@
 # 🏓 Pong Game
 
-![Gameplay](screenshots/GamePlay.PNG)
+
 
 Uma recriação do clássico Pong desenvolvida em C++ utilizando a biblioteca Raylib, com modos de jogo, inteligência artificial, personalização de cores e efeitos sonoros.
 
